@@ -1,0 +1,10 @@
+{
+  "population_size": 50,
+  "generations": 100,
+  "crossover_rate": 0.8,
+  "mutation_rate": 0.1,
+  "elitism_count": 2,
+  "local_search_rate": 0.2,
+  "local_search_steps": 3,
+  "seed": null
+}
