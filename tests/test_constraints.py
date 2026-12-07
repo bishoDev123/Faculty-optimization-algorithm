@@ -106,3 +106,22 @@ def test_invalid_room_and_session():
     codes = {v.code for v in violations}
     assert "INVALID_ROOM" in codes
     assert "INVALID_SESSION" in codes
+
+
+def test_invalid_day_lecturer_and_group():
+    problem = _sample_problem()
+    problem.sessions.append(
+        LectureSession(id="S_BAD", course_id="C1", lecturer_id="L99", group_id="G99", duration=1)
+    )
+    timetable = Timetable(
+        assignments=[
+            Assignment(session_id="S1", room_id="R1", day=-1, start_slot=0),
+            Assignment(session_id="S2", room_id="R1", day=99, start_slot=0),
+            Assignment(session_id="S_BAD", room_id="R1", day=0, start_slot=0),
+        ]
+    )
+    violations = find_conflicts(timetable, problem)
+    codes = {v.code for v in violations}
+    assert "INVALID_DAY" in codes
+    assert "INVALID_LECTURER" in codes
+    assert "INVALID_GROUP" in codes
