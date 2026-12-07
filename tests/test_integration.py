@@ -145,6 +145,10 @@ def test_repeated_trials_are_recorded(example_problem):
     results = run_experiment(
         example_problem, "GA", GA_CONFIG, seeds=[3, 4, 5]
     )
+    
+    for result in results:
+        print(result.metadata)
+    
     summary = summarize_results(results)
 
     assert [result.metadata["seed"] for result in results] == [3, 4, 5]

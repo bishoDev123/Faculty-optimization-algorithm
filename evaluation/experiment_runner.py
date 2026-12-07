@@ -133,6 +133,10 @@ def run_experiment(
             metadata["seed"] = seed
             metadata["trial_index"] = trial_index
             metadata["config"] = copy.deepcopy(config_snapshot)
+            if algo == "GA":
+                metadata["fitness_evaluations"] = _count_ga_evaluations(
+                    config_snapshot
+                )
             result.metadata = metadata
             results.append(result)
 
@@ -150,3 +154,18 @@ def run_experiment(
         raise ExperimentError(algo, failures, partial_results=results)
 
     return results
+
+def _count_ga_evaluations(config: Any) -> int:
+    population_size = config.get("population_size", 50)
+    generations = config.get("generations", 100)
+    elitism_count = config.get("elitism_count", 2)
+
+    selection_calls = (
+        (population_size - elitism_count + 1) // 2
+    )
+
+    return (
+        generations * population_size
+        + generations * selection_calls * population_size
+        + population_size
+    )
