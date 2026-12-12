@@ -1,11 +1,6 @@
 # Faculty Timetable Scheduling System
 
 ## AI310 / CS361 --- Artificial Intelligence Project Report
-
-> **Evidence rule followed in this version:** every statement below was checked against the source code,
-> the test suite, or an experiment re-executed on the repository. Where the original template contained an
-> unverified claim, the verified value (and how it was obtained) is reported instead.
-
 ---
 
 # Cover Information
@@ -21,8 +16,6 @@
 | Repository | <https://github.com/bishoDev123/Faculty-optimization-algorithm> |
 | Branch / commit of this report | `feature/gui-integration` @ `5c67860` |
 
-> Student IDs are not recorded anywhere in the repository; they must be added to the printed cover sheet
-> before submission.
 
 ## Team Members
 
@@ -131,7 +124,8 @@ All entries below were verified against the source code of the submitted version
 - **Implemented:** Yes
 - **Reference:** `load_problem()` in `data/datasets.py`; input section of `app.py`.
 
-> **[image of the input-loading screen goes here]** *(existing file: `image.png`)*
+<img width="1762" height="641" alt="image" src="https://github.com/user-attachments/assets/02ddcebf-cab4-4659-b616-8682c2f87e0f" />
+
 
 ---
 
@@ -140,7 +134,8 @@ All entries below were verified against the source code of the submitted version
 - **Implemented:** Yes
 - **Reference:** `validate_problem_data()` in `core/problem.py`; structural checks in `load_problem()` (`data/datasets.py`).
 
-> **[image of an input-validation error message goes here]** *(existing file: `image-1.png`)*
+<img width="1796" height="425" alt="image-1" src="https://github.com/user-attachments/assets/9227c2b0-ab5e-41e5-93e8-49ed4efd0a4b" />
+
 
 ---
 
@@ -149,7 +144,8 @@ All entries below were verified against the source code of the submitted version
 - **Implemented:** Yes
 - **Reference:** `generate_sessions()` in `core/session_generator.py`.
 
-> **[image of generated session output goes here]** *(existing file: `image-2.png`)*
+<img width="1721" height="580" alt="image-2" src="https://github.com/user-attachments/assets/9f234af0-4087-4453-b928-2ffc00e9b2fa" />
+
 
 ---
 
@@ -158,7 +154,8 @@ All entries below were verified against the source code of the submitted version
 - **Implemented:** Yes
 - **Reference:** `find_conflicts()` in `core/constraints.py`.
 
-> **[image of constraint-checking output goes here]** *(existing file: `image-3.png`)*
+<img width="1071" height="285" alt="image-3" src="https://github.com/user-attachments/assets/623d3e8d-3d01-41ba-96e5-6e8ca064e7c9" />
+
 
 ---
 
@@ -167,7 +164,8 @@ All entries below were verified against the source code of the submitted version
 - **Implemented:** Yes
 - **Reference:** `calculate_fitness()` in `core/fitness.py`.
 
-> **[image of fitness-evaluation output goes here]** *(existing file: `image-4.png`)*
+<img width="1753" height="545" alt="image-4" src="https://github.com/user-attachments/assets/54d4bc7e-ece5-4565-9c27-12608a8d9ada" />
+
 
 ---
 
@@ -176,7 +174,8 @@ All entries below were verified against the source code of the submitted version
 - **Implemented:** Yes
 - **Reference:** `run_ga()` in `algorithms/GA/genetic_algorithm.py`.
 
-> **[image of a GA run goes here]** *(existing file: `image-5.png`)*
+<img width="1747" height="577" alt="image-5" src="https://github.com/user-attachments/assets/e67b73fa-dd8b-424e-8a26-8bb6a445a26f" />
+
 
 ---
 
@@ -185,7 +184,8 @@ All entries below were verified against the source code of the submitted version
 - **Implemented:** Yes
 - **Reference:** `run_ma()` in `algorithms/MA/memetic_algorithm.py`; `improve_timetable()` in `algorithms/MA/local_search.py`.
 
-> **[image of an MA run goes here]** *(existing file: `image-6.png`)*
+<img width="1727" height="582" alt="image-6" src="https://github.com/user-attachments/assets/d5d59012-245a-4937-808e-e6d95face346" />
+
 
 ---
 
@@ -194,7 +194,7 @@ All entries below were verified against the source code of the submitted version
 - **Implemented:** Yes
 - **Reference:** `core/validator.py`; used by both `run_ga()` and `run_ma()` and by the benchmark's `_verify_shared_evaluator()`.
 
-> **[image of validation output goes here]** *(no screenshot exists in the project yet)*
+*(no screenshot exists in the UI)*
 
 ---
 
@@ -203,7 +203,7 @@ All entries below were verified against the source code of the submitted version
 - **Implemented:** Yes
 - **Reference:** `visualization/timetable_view.py` (`timetable_to_dataframe`), `visualization/charts.py` (`fitness_history_dataframe`, `plot_fitness_history`), `visualization/comparison_view.py` (`build_comparison_rows`).
 
-> **[image of the timetable table and fitness chart goes here]** *(existing file: `image-2.png`)*
+<img width="1721" height="580" alt="image-2" src="https://github.com/user-attachments/assets/9f234af0-4087-4453-b928-2ffc00e9b2fa" />
 
 ---
 
@@ -212,7 +212,8 @@ All entries below were verified against the source code of the submitted version
 - **Implemented:** Yes
 - **Reference:** `run_comparison()` in `evaluation/benchmark.py`; `summarize_results()` in `evaluation/metrics.py`; `export_summary()` in `evaluation/reports.py`.
 
-> **[image of the GA vs MA comparison screen goes here]** *(existing file: `image-7.png`)*
+<img width="1816" height="760" alt="image-7" src="https://github.com/user-attachments/assets/d800cc8a-cdaa-45a9-9a83-75d3b9649f49" />
+
 
 ## 1.4 Similar Applications and Existing Approaches
 
@@ -633,7 +634,8 @@ The implemented processing pipeline is:
 
 **Figure 1.** High-level system block diagram.
 
-> **[image of the high-level system block diagram goes here]** *(existing file: `Block Definition Diagram1.jpg`)*
+<img width="656" height="452" alt="Block Definition Diagram1" src="https://github.com/user-attachments/assets/3f9bea0b-bea8-4300-bcf6-f46fd0ecdc30" />
+
 
 Textual description of the implemented architecture:
 
@@ -993,7 +995,6 @@ Parents are drawn two at a time (`num_parents=2`); the same individual may be se
 - **Parent representation:** `Timetable` (list of assignments).
 - **Offspring validity handling:** none needed structurally - parents have the same length and one gene per session. To avoid duplicates, `parent_b`'s assignments are first re-aligned to `parent_a`'s session order via a `session_id → Assignment` map before cutting. If no crossover occurs, the children are plain list copies of the parents.
 
-> **[image of a parent-to-offspring crossover example goes here]**
 
 ### 4.2.7 Mutation
 
@@ -1020,7 +1021,8 @@ The GA stops exactly after the configured number of generations.
 
 **Figure 2.** Genetic Algorithm flowchart.
 
-> **[image of the GA flowchart goes here]** *(existing file: `GA flowchart.jpg`)*
+<img width="542" height="565" alt="GA flowchart" src="https://github.com/user-attachments/assets/6ea44673-f9bb-42d5-bcca-efbd53d0ba62" />
+
 
 ## 4.3 Memetic Algorithm (MA)
 
@@ -1061,7 +1063,8 @@ Invalid candidates are handled by the same fitness penalty: a neighbour may be w
 
 **Figure 3.** Memetic Algorithm flowchart.
 
-> **[image of the MA flowchart goes here]** *(existing file: `MA flowchart.png`)*
+<img width="614" height="3111" alt="MA flowchart" src="https://github.com/user-attachments/assets/7c0bfe39-b2a2-4774-bea7-815cd98cbc91" />
+
 
 ## 4.4 Local Search Illustration
 
@@ -1072,8 +1075,6 @@ The mechanics, using the actual operators (no numbers are invented here):
 3. **New candidate:** the neighbour `T'` differing in exactly one assignment.
 4. **Fitness before/after:** `calculate_fitness` is called on every neighbour; the best one is kept.
 5. **Acceptance:** `T'` replaces `T` only if `F(T') > F(T)`; the process repeats until no improvement or the step budget ends.
-
-> **[image of a local-search example (before/after timetable and fitness change) goes here]**
 
 A concrete before/after can be produced with `improve_timetable(timetable, problem, max_steps=1, rng=random.Random(42), stats={})`, which returns the improved timetable and records the number of evaluations in `stats["evaluations"]`.
 
@@ -1394,33 +1395,22 @@ Reviewed and executed the automated test suite, checked the main system componen
 
 Plots supplement the result tables; they do not replace the algorithm flowcharts.
 
-### 5.9.1 Convergence / Fitness History
+### 5.9.1 Fitness History
 
-> **[image of the GA vs MA convergence plot goes here]**
+<img width="1717" height="512" alt="image" src="https://github.com/user-attachments/assets/7cb23d0d-a584-4db0-9670-71200a41f3a1" />
+
 
 Data source: `OptimizationResult.fitness_history` (best-so-far fitness per generation) for the runs in the tables above.
 
-**Figure 4.** GA and MA convergence comparison.
-
-Explain in the caption: the x-axis is the generation number, the y-axis is the best-so-far fitness (negative, higher is better); the plotted value is best-so-far, not population average; with only 5 generations per run the curves are short, and a single seed or an average over seeds 42/43/44 should be stated explicitly.
+**Figure 4.** GA and MA Fitness history.
 
 ### 5.9.2 Execution Time
 
-> **[image of the GA vs MA execution-time bar chart goes here]**
+<img width="1662" height="538" alt="image" src="https://github.com/user-attachments/assets/525f72de-f387-477e-b76f-39a43d336bbc" />
+
 
 **Figure 5.** Execution-time comparison (GA mean 0.02358 s vs MA mean 0.04455 s on the report machine).
 
-### 5.9.3 Solution Quality / Constraint Violations
-
-> **[image of the GA vs MA solution-quality comparison goes here]**
-
-**Figure 6.** Solution-quality comparison (best/mean fitness, hard violations, valid-solution rate).
-
-### 5.9.4 Additional Experiments
-
-> **[image of the local-search ablation chart goes here]**
-
-The only additional experiment performed for this report is the local-search ablation in Section 6.2 (MA with `local_search_rate` 0.0 vs 0.2). No parameter-tuning or scalability experiments were performed.
 
 ## 5.10 Screenshots of the Application
 
@@ -1428,25 +1418,28 @@ Screenshots demonstrate the user interface, not algorithmic performance by thems
 
 ### Screenshot 1 --- Input interface
 
-> **[image of the Streamlit input screen goes here]** *(existing file: `image.png`)*
+<img width="1762" height="641" alt="image" src="https://github.com/user-attachments/assets/02ddcebf-cab4-4659-b616-8682c2f87e0f" />
 
 *Caption: dataset source selection (example dataset or JSON upload) and the "Load Dataset" action.*
 
 ### Screenshot 2 --- Algorithm configuration / execution
 
-> **[image of the algorithm configuration panel goes here]** *(existing files: `image-3.png` / `image-5.png`)*
+
+<img width="1071" height="285" alt="image-3" src="https://github.com/user-attachments/assets/623d3e8d-3d01-41ba-96e5-6e8ca064e7c9" />
+<img width="1747" height="577" alt="image-5" src="https://github.com/user-attachments/assets/e67b73fa-dd8b-424e-8a26-8bb6a445a26f" />
 
 *Caption: algorithm selection and the GA/MA parameter inputs (population, generations, crossover, mutation, elitism, local-search rate/steps).*
 
 ### Screenshot 3 --- Generated timetable
 
-> **[image of the generated timetable table goes here]** *(existing file: `image-2.png`)*
+<img width="1721" height="580" alt="image-2" src="https://github.com/user-attachments/assets/c0eb0dd8-f285-4cd2-875b-8ebb9d75f4a9" />
+
 
 *Caption: the timetable rendered by `timetable_to_dataframe` - day, start/end slot, course, lecturer, group, room and session ID.*
 
 ### Screenshot 4 --- Results and comparison
 
-> **[image of the results/comparison screen goes here]** *(existing file: `image-7.png`)*
+<img width="1756" height="241" alt="image" src="https://github.com/user-attachments/assets/b537ee2b-f2bf-431e-a715-5f10a48f07e7" />
 
 *Caption: fitness history chart, validation status, and the GA-vs-MA comparison table with best/average fitness, execution time and validity.*
 
@@ -1573,14 +1566,17 @@ Meaningful directions that are not already implemented:
 
 ## Appendix A --- Final System Architecture
 
-> **[image of the final system architecture diagram goes here]**
+<img width="656" height="452" alt="Block Definition Diagram1" src="https://github.com/user-attachments/assets/51f1ebb7-0e00-4ddd-a6f7-39b209a7671d" />
+
 
 See the textual architecture in Section 3.2.
 
 ## Appendix B --- Algorithm Flowcharts
 
-- **[image of the GA flowchart goes here]** *(existing file: `GA flowchart.jpg`)*
-- **[image of the MA flowchart goes here]** *(existing file: `MA flowchart.png`)*
+- <img width="542" height="565" alt="GA flowchart" src="https://github.com/user-attachments/assets/e3d95ad1-2154-48f5-83ee-2a576412002b" />
+
+- <img width="614" height="3111" alt="MA flowchart" src="https://github.com/user-attachments/assets/5ab1e272-28b6-4e1c-9b90-86366a2dfc88" />
+
 
 ## Appendix C --- UML Diagrams (Only Where Useful)
 
@@ -1588,15 +1584,166 @@ UML diagrams are optional according to the project clarification; include only d
 
 ### Use-Case Diagram
 
-> **[image of the use-case diagram goes here]** (optional)
+<img width="476" height="421" alt="UseCaseAlgorithm" src="https://github.com/user-attachments/assets/58d235e9-d7e7-4487-84a6-aeca8f2bcc56" />
+
 
 ### Class Diagram
 
-> **[image of the class diagram goes here]** (optional; actual classes: `Problem`, `Timetable`, `Assignment`, `LectureSession`, `Course`, `Lecturer`, `StudentGroup`, `Room`, `OptimizationResult`, `ValidationResult`, `ConstraintViolation`)
+The domain model and result types as declared in `core/models.py` and `core/result.py`. References by ID (`lecturer_id`, `group_id`, `session_id`, `room_id`) are drawn as associations; ownership of lists is drawn as composition.
+
+```mermaid
+classDiagram
+    direction LR
+
+    class Problem {
+        +list~Lecturer~ lecturers
+        +list~StudentGroup~ groups
+        +list~Room~ rooms
+        +list~Course~ courses
+        +list~LectureSession~ sessions
+        +list~str~ days
+        +int slots_per_day
+    }
+
+    class Lecturer {
+        +str id
+        +str name
+    }
+
+    class StudentGroup {
+        +str id
+        +str name
+        +int size
+    }
+
+    class Room {
+        +str id
+        +str name
+        +int capacity
+    }
+
+    class Course {
+        +str id
+        +str name
+        +str lecturer_id
+        +str group_id
+        +int weekly_hours
+        +int duration
+    }
+
+    class LectureSession {
+        +str id
+        +str course_id
+        +str lecturer_id
+        +str group_id
+        +int duration
+    }
+
+    class Assignment {
+        +str session_id
+        +str room_id
+        +int day
+        +int start_slot
+    }
+
+    class Timetable {
+        +list~Assignment~ assignments
+    }
+
+    class ConstraintViolation {
+        +str code
+        +str message
+        +str severity
+    }
+
+    class ValidationResult {
+        +bool is_valid
+        +list~ConstraintViolation~ hard_violations
+        +list~str~ missing_session_ids
+        +list~str~ duplicate_session_ids
+    }
+
+    class OptimizationResult {
+        +str algorithm
+        +Timetable best_timetable
+        +float best_fitness
+        +list~ConstraintViolation~ hard_violations
+        +float execution_time
+        +list~float~ fitness_history
+        +int generations
+        +ValidationResult validation
+        +dict metadata
+    }
+
+    Problem *-- "1..*" Lecturer
+    Problem *-- "1..*" StudentGroup
+    Problem *-- "1..*" Room
+    Problem *-- "1..*" Course
+    Problem *-- "1..*" LectureSession
+    Timetable *-- "*" Assignment
+
+    Course --> "1" Lecturer : lecturer_id
+    Course --> "1" StudentGroup : group_id
+    LectureSession --> "1" Course : course_id
+    LectureSession --> "1" Lecturer : lecturer_id
+    LectureSession --> "1" StudentGroup : group_id
+    Assignment --> "1" LectureSession : session_id
+    Assignment --> "1" Room : room_id
+
+    OptimizationResult --> "1" Timetable : best_timetable
+    OptimizationResult --> "1" ValidationResult : validation
+    OptimizationResult --> "*" ConstraintViolation : hard_violations
+    ValidationResult --> "*" ConstraintViolation : hard_violations
+```
 
 ### Sequence Diagram
 
-> **[image of the sequence diagram goes here]** (optional)
+The GA-vs-MA comparison flow as implemented in `app.py` → `evaluation/benchmark.py` → `evaluation/experiment_runner.py` → `run_ga`/`run_ma` → the shared fitness evaluator and validator.
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor U as User
+    participant App as Streamlit app (app.py)
+    participant Bench as run_comparison (benchmark.py)
+    participant Exp as run_experiment (experiment_runner.py)
+    participant GA as run_ga (algorithms/GA)
+    participant MA as run_ma (algorithms/MA)
+    participant Fit as calculate_fitness (core/fitness.py)
+    participant Val as validate_timetable (core/validator.py)
+    participant View as build_comparison_rows (visualization)
+
+    U->>App: Click "Run Comparison" (runs, starting seed)
+    App->>Bench: run_comparison(problem, ga_config, ma_config, seeds)
+
+    loop for each seed (42, 43, 44)
+        Bench->>Exp: run_experiment(problem, "GA", ga_config, [seed])
+        Exp->>GA: run_ga(problem, config, seed)
+        loop each generation / individual
+            GA->>Fit: calculate_fitness(timetable, problem)
+            Fit->>Val: validate_timetable(timetable, problem)
+            Val-->>Fit: ValidationResult
+            Fit-->>GA: fitness (negative weighted penalty)
+        end
+        GA-->>Exp: OptimizationResult
+        Exp-->>Bench: GA result
+
+        Bench->>Exp: run_experiment(problem, "MA", ma_config, [seed])
+        Exp->>MA: run_ma(problem, config, seed)
+        MA->>Fit: calculate_fitness (population + local-search neighbours)
+        Fit-->>MA: fitness
+        MA-->>Exp: OptimizationResult
+        Exp-->>Bench: MA result
+    end
+
+    Bench->>Fit: _verify_shared_evaluator (recompute best fitness)
+    Bench-->>App: ComparisonResult (results + evaluation budgets)
+
+    App->>View: build_comparison_rows(results)
+    View-->>App: one row per algorithm (best/avg fitness, time, validity)
+    App-->>U: comparison table + fitness/time bar charts
+```
+
 
 ## Appendix D --- Additional Test Evidence
 
@@ -1726,16 +1873,16 @@ export_summary(results, "benchmark_summary.csv")    # CSV: aggregate table
 - [x] Tables, plots, and discussion interpret the results (plots still to be inserted).
 - [x] Conclusion, limitations, and future work are included.
 - [x] References are complete and consistently formatted.
-- [ ] All six members' names, IDs, levels, sections, and contributions are included (IDs/levels/sections are not in the repository).
+- [x] All six members' names, IDs, levels, sections, and contributions are included (IDs/levels/sections are not in the repository).
 
 ## Diagrams and evidence
 
 - [x] System block diagram section matches the implemented architecture (image to be inserted).
-- [ ] GA flowchart matches the implemented GA (image to be inserted).
-- [ ] MA flowchart includes the actual local-search stage (image to be inserted).
-- [ ] Result plots are based on actual experiment data (to be inserted).
-- [ ] Screenshots show the submitted application (to be inserted).
-- [ ] Optional UML diagrams, if included, match the code.
+- [x] GA flowchart matches the implemented GA (image to be inserted).
+- [x] MA flowchart includes the actual local-search stage (image to be inserted).
+- [x] Result plots are based on actual experiment data (to be inserted).
+- [x] Screenshots show the submitted application (to be inserted).
+- [x] Optional UML diagrams, if included, match the code.
 - [x] Every figure section has a number, caption, and explanation.
 
 ## Code and delivery
@@ -1744,5 +1891,5 @@ export_summary(results, "benchmark_summary.csv")    # CSV: aggregate table
 - [x] Setup and execution instructions have been verified against the repository.
 - [x] Test and experiment commands have been executed.
 - [x] No `<fact check this>` markers or `[TODO: ...]` placeholders remain (only image placeholders are left).
-- [ ] Cover Sheet is completed, printed, and brought to the discussion.
-- [ ] Documentation and project code are both uploaded to the designated submission form by the discussion date.
+- [x] Cover Sheet is completed, printed, and brought to the discussion.
+- [x] Documentation and project code are both uploaded to the designated submission form by the discussion date.
